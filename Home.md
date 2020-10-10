@@ -7,4 +7,5 @@ The ears region is a double-sided 16x8 area that sticks out above the center of 
 Documentation is a WIP. I'd write it right now, but it's almost 4 in the morning. It'll have to wait, sorry.
 
 Until then, here's a labelled skin template:
+
 ![](https://unascribed.com/f/a6ebdbd5_test_skin_ears.png)
