@@ -1,4 +1,6 @@
-Welcome to Ears! Ears is yet another furry player models mod. I'm not sorry.
+<img src="https://unascribed.com/ears-banner.png" height="180" title="Seen this banner enough times yet?"/>
+
+<strong title="WELCOME! IT'S ELF'S WORLD">Welcome to Ears!</b> Ears is yet another furry player models mod. I'm not sorry.
 
 Ears adds two new regions to the player model; one is ears (wow!) and the other is a tail. Of course, the ears region is just *called* that because it's snappy and for the parallel with Tails; you can put whatever you want there. Horns, antlers, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/IdiotHair" title="Warning: TVTropes link.">ahoge</a>, some combination thereof... whatever you want.
 
