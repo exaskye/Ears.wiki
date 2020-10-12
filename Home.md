@@ -57,3 +57,5 @@ Note that the tail is attached just above the base of the torso; exactly two pix
 <img width="1280" src="https://blob.jortage.com/blobs/7/8a3/78a3621422a17b753c94cd0eaac6fc2fa958470f3c1cd87c7211c099ff2e9ca281466014dc2930f1e7d3c0d8e2c2a8ed9012b26ba88348c06437fe6bb83ad459" title="I don't have any witty text to put here. Sorry."/><br/>
 
 The tail also sways backward just a bit while walking to avoid clipping *too* badly into the legs.
+
+Hopefully that's enough to help you understand how the mod works and how to make a skin using it. Please [open an issue](https://github.com/unascribed/Ears/issues/new?labels=question) if you have further questions.
