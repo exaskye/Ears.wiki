@@ -41,6 +41,11 @@ Now that you've done this, these green areas have acquired new and exciting feat
 
 Note the fact "Ears (back)" is rotated 90°; this is because that area *really is* rotated. There's not enough space on the skin texture for two right-side-up 16x8 areas, so a compromise was made.
 
+<details>
+<summary>Tip for GIMP users</summary>
+A little-known feature is the ability to <i>rotate the canvas</i>. Just hold shift and middle-click drag; use ctrl to constrain angles. By doing this you can rotate the entire canvas by 90° while you work on the back of the ears.
+</details>
+
 Let's draw some arrows on our regions and make the back Ears area red so we can tell what's going on ingame.
 
 <img src="https://blob.jortage.com/blobs/1/6d3/16d3550d8d9d911e13c4fed1050fa566ba56f805c1e1240442728cf8f210829eccb09bb5add7ce8b650167f01b3d80fe78fdec927723a09cc31c24f1ed5813e8" title="If you think these colors are bad, you should try being the one editing these skins at 1200% zoom at 1 in the morning."/><br/>
