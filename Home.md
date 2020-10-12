@@ -4,7 +4,7 @@
 
 Ears adds two new regions to the player model; one is ears (wow!) and the other is a tail. Of course, the ears region is just *called* that because it's snappy and for the parallel with Tails; you can put whatever you want there. Horns, antlers, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/IdiotHair" title="Warning: TVTropes link.">ahoge</a>, some combination thereof... whatever you want.
 
-The ears region is a double-sided 16x8 area that sticks out above the center of the player's head, and the tail is a rotated 12x8 area near the base of the player's torso. (Note: The tail does not come out of the true bottom of the torso, but a couple pixels up.)
+The ears region is a double-sided 16×8 area that sticks out above the center of the player's head, and the tail is a rotated 8×12 area near the base of the player's torso. (Note: The tail does not come out of the true bottom of the torso, but a couple pixels up.)
 
 For illustration, we'll be using a version of the Steve skin with all areas used by vanilla filled in with magenta:
 
@@ -29,7 +29,7 @@ Still a lot of overspill, to be sure, but it's a major improvement.
 # Let's get ears-y
 
 The very first thing you need to do to a skin is add a special rectangle at `0, 32` with the exact color <code title="// chosen by fair dice roll
-// guaranteed to be random">#3F23D8</code> that is 4x4. On our Steve skin, that looks like this (with the relevant area circled):
+// guaranteed to be random">#3F23D8</code> that is 4×4. On our Steve skin, that looks like this (with the relevant area circled):
 
 <img src="https://blob.jortage.com/blobs/c/474/c474253ceabafb0f1493060a9a5ab7ce9699fa8b9e081830de187fc94eb63ecf7b3a65d2f983737e7a53027693ef7969e45caf910e8c5dae2e6b8a32d75adc71" title="Magic pink, meet magic blue."/><br/>
 
@@ -39,7 +39,7 @@ Now that you've done this, these green areas have acquired new and exciting feat
 
 <img src="https://blob.jortage.com/blobs/2/934/29349cff81427c5926e81e0b7ba2bac010e6854ea2191f191ffea7f09791cb6065807a10c59127fa6f5e4e3b3866caf4a5daeaea38cf9d377d92c31a35248438" title="It's getting a bit crowded in here."/><br/>
 
-Note the fact "Ears (back)" is rotated 90°; this is because that area *really is* rotated. There's not enough space on the skin texture for two right-side-up 16x8 areas, so a compromise was made.
+Note the fact "Ears (back)" is rotated 90°; this is because that area *really is* rotated. There's not enough space on the skin texture for two right-side-up 16×8 areas, so a compromise was made.
 
 <details>
 <summary>Tip for GIMP users</summary>
