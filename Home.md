@@ -1,6 +1,6 @@
 Welcome to Ears! Ears is yet another furry player models mod. I'm not sorry.
 
-Ears adds two new regions to the player model; one is ears (wow!) and the other is a tail.
+Ears adds two new regions to the player model; one is ears (wow!) and the other is a tail. Of course, the ears region is just *called* that because it's snappy and for the parallel with Tails; you can put whatever you want there. Horns, antlers, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/IdiotHair" title="Warning: TVTropes link.">ahoge</a>, some combination thereof... whatever you want.
 
 The ears region is a double-sided 16x8 area that sticks out above the center of the player's head, and the tail is a rotated 12x8 area near the base of the player's torso. (Note: The tail does not come out of the true bottom of the torso, but a couple pixels up.)
 
