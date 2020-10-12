@@ -43,7 +43,7 @@ Let's draw some arrows on our regions and make the back Ears area red so we can 
 
 <img src="https://blob.jortage.com/blobs/1/6d3/16d3550d8d9d911e13c4fed1050fa566ba56f805c1e1240442728cf8f210829eccb09bb5add7ce8b650167f01b3d80fe78fdec927723a09cc31c24f1ed5813e8" title="If you think these colors are bad, you should try being the one editing these skins at 1200% zoom at 1 in the morning."/><br/>
 
-Now that we have some illustrative arrows and useful colors, let's go in game and see what happened to our delicious ear-searing pixels.
+Now that we have some illustrative arrows and useful colors, let's go in game and see what happened to our delicious eye-searing pixels.
 
 <img width="1280" src="https://blob.jortage.com/blobs/6/bd0/6bd0bb5d4906ab6376fd0d50d53c1fca81a1f3e7b5457c905ed589c5dedba74768b0eb4ee67a18fb923a311e15217f102357bd83c762b14340b1e34bbf248cf1" title="AAA MY EYES"/><br/>
 
