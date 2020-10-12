@@ -33,7 +33,7 @@ The very first thing you need to do to a skin is add a special rectangle at `0, 
 
 ***Beware PNG optimizers***. If you use a *lossy* optimizer that does color reduction like pngquant, that special Ears square might become a slightly wrong color and make Ears think your skin doesn't use its features.
 
-Now that you've done this, these two green areas have acquired new and exciting features:
+Now that you've done this, these green areas have acquired new and exciting features:
 
 <img src="https://blob.jortage.com/blobs/2/934/29349cff81427c5926e81e0b7ba2bac010e6854ea2191f191ffea7f09791cb6065807a10c59127fa6f5e4e3b3866caf4a5daeaea38cf9d377d92c31a35248438" title="It's getting a bit crowded in here."/><br/>
 
