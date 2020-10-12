@@ -37,4 +37,23 @@ Now that you've done this, these two green areas have acquired new and exciting 
 
 <img src="https://blob.jortage.com/blobs/2/934/29349cff81427c5926e81e0b7ba2bac010e6854ea2191f191ffea7f09791cb6065807a10c59127fa6f5e4e3b3866caf4a5daeaea38cf9d377d92c31a35248438" title="It's getting a bit crowded in here."/><br/>
 
-# WIP. Saving as I write so I don't lose work.
+Note the fact "Ears (back)" is rotated 90°; this is because that area *really is* rotated. There's not enough space on the skin texture for two right-side-up 16x8 areas, so a compromise was made.
+
+Let's draw some arrows on our regions and make the back Ears area red so we can tell what's going on ingame.
+
+<img src="https://blob.jortage.com/blobs/1/6d3/16d3550d8d9d911e13c4fed1050fa566ba56f805c1e1240442728cf8f210829eccb09bb5add7ce8b650167f01b3d80fe78fdec927723a09cc31c24f1ed5813e8" title="If you think these colors are bad, you should try being the one editing these skins at 1200% zoom at 1 in the morning."/><br/>
+
+Now that we have some illustrative arrows and useful colors, let's go in game and see what happened to our delicious ear-searing pixels.
+
+<img width="1280" src="https://blob.jortage.com/blobs/6/bd0/6bd0bb5d4906ab6376fd0d50d53c1fca81a1f3e7b5457c905ed589c5dedba74768b0eb4ee67a18fb923a311e15217f102357bd83c762b14340b1e34bbf248cf1" title="AAA MY EYES"/><br/>
+
+Er, let's turn off those pink layers.
+
+<img width="1280" src="https://blob.jortage.com/blobs/9/f3a/9f3a31a9fd42e1b21a339d72bdc5e9accb8e58acb490fc811cf402fe560adef6f1595f01ac25a64d935ad2e1081f70c4f0b7f0619fd877555f377bac2fe9d75c" title="A familiar face, now with a weird hat."/><br/>
+<img width="1280" src="https://blob.jortage.com/blobs/1/8a9/18a9ff49d96abce20ecb6d4857cbf2203293cf8f061ad9421587ea0f8ba8bbc8840c6b90462899f80783f09e1ae6d63590ca5158119595d52499b444671ebe2c" title="*freecams behind you* nothin' personnel, kid"/><br/>
+
+Note that the tail is attached just above the base of the torso; exactly two pixels, in fact.
+
+<img width="1280" src="https://blob.jortage.com/blobs/7/8a3/78a3621422a17b753c94cd0eaac6fc2fa958470f3c1cd87c7211c099ff2e9ca281466014dc2930f1e7d3c0d8e2c2a8ed9012b26ba88348c06437fe6bb83ad459" title="I don't have any witty text to put here. Sorry."/><br/>
+
+The tail also sways backward just a bit while walking to avoid clipping *too* badly into the legs.
