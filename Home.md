@@ -1,4 +1,4 @@
-<img src="https://unascribed.com/ears-banner.png" height="180" title="Seen this banner enough times yet?"/>
+<img src="https://unascribed.com/ears-banner.png" width="512" title="Seen this banner enough times yet?"/>
 
 <strong title="WELCOME! IT'S ELF'S WORLD">Welcome to Ears!</strong> Ears is yet another furry player models mod. <span title="I will never apologize for expressing myself, and nobody should.">I'm not sorry.</span>
 
