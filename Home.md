@@ -4,7 +4,7 @@
 
 Ears adds two new regions to the player model; one is ears (wow!) and the other is a tail. Of course, the ears region is just *called* that because it's snappy and for the parallel with Tails; you can put whatever you want there. Horns, antlers, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/IdiotHair" title="Warning: TVTropes link.">ahoge</a>, some combination thereof... whatever you want.
 
-The ears region is a double-sided 16×8 area that sticks out above the center of the player's head, and the tail is a rotated 8×12 area near the base of the player's torso. (Note: The tail does not come out of the true bottom of the torso, but a couple pixels up.)
+The ears region is a double-sided 16×8 area that sticks out above the center of the player's head, and the tail is a rotated 8×12 area near the base of the player's torso. (The tail does not come out of the true bottom of the torso, but a couple pixels up.) **Note**: v1.2.0 added a bunch of new regions and new ways of using the existing regions, but that hasn't been documented yet. Sorry.
 
 For illustration, we'll be using a version of the Steve skin with all areas used by vanilla filled in with magenta:
 
