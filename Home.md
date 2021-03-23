@@ -2,6 +2,14 @@
 
 <strong title="WELCOME! IT'S ELF'S WORLD">Welcome to Ears!</strong> Ears is yet another furry player models mod. <span title="I will never apologize for expressing myself, and nobody should.">I'm not sorry.</span>
 
+# New: Ears Skin Manipulator
+
+Check out the [Ears Skin Manipulator](https://unascribed.com/ears) for a live preview of your skin, and an easy way to configure the post-1.2.0 regions and associated magic pixels. You can use the sample skin system to figure out what the regions look like and where they are on the skin PNG.
+
+The Manipulator is considered the current documentation, but it's still in beta. The old documentation that only describes how to use the pre-1.2.0 regions follows.
+
+# Old Documentation
+
 Ears adds two new regions to the player model; one is ears (wow!) and the other is a tail. Of course, the ears region is just *called* that because it's snappy and for the parallel with Tails; you can put whatever you want there. Horns, antlers, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/IdiotHair" title="Warning: TVTropes link.">ahoge</a>, some combination thereof... whatever you want.
 
 The ears region is a double-sided 16×8 area that sticks out above the center of the player's head, and the tail is a rotated 8×12 area near the base of the player's torso. (The tail does not come out of the true bottom of the torso, but a couple pixels up.) **Note**: v1.2.0 added a bunch of new regions and new ways of using the existing regions, but that hasn't been documented yet. Sorry.
