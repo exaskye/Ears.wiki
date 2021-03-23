@@ -2,7 +2,7 @@
 
 <strong title="WELCOME! IT'S ELF'S WORLD">Welcome to Ears!</strong> Ears is yet another furry player models mod. <span title="I will never apologize for expressing myself, and nobody should.">I'm not sorry.</span>
 
-# New: Ears Skin Manipulator
+# 🆕 Ears Skin Manipulator
 
 Check out the [Ears Skin Manipulator](https://unascribed.com/ears) for a live preview of your skin, and an easy way to configure the post-1.2.0 regions and associated magic pixels. You can use the sample skin system to figure out what the regions look like and where they are on the skin PNG.
 
