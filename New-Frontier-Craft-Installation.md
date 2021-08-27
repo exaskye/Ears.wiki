@@ -6,4 +6,8 @@ You'll need to specify the Java agent as a JVM argument. The simplest installati
 * Rename it to "ears.jar".
 * Add `-javaagent:ears.jar` to your JVM arguments.
 
+The directory should look something like this:
+
+![](https://blob.jortage.com/blobs/d/249/d2498eafc425d1cffc3858d6af1ca238d6765808844ebf3251116fcff7e57f87b85d743b80963684725a4a06d3e390116268dee411bde5ff5573192c710ee852)
+
 That's it; you should see "Hello from Ears!" as the very first line in your game output if it worked.
