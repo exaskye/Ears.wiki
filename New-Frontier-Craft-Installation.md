@@ -1,5 +1,7 @@
 NFC doesn't have a proper loader around it that supports class patching. So, Ears for NFC comes with a Java agent.
 
+**Ears for NFC is *not* a jar mod! If you install it as one, the game will crash with a message pointing you here.** (The reason it is not a jar mod is to ensure it stays compatible with future updates to NFC without changes from me, without accidentally clobbering new changes to NFC.)
+
 You'll need to specify the Java agent as a JVM argument. The simplest installation possible follows:
 
 * Download ears-nfc-VERSION.jar from [GitHub releases](https://github.com/unascribed/Ears/releases) into your NFC game directory. The one with "NFCsaves" and such.
