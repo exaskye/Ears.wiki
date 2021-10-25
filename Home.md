@@ -8,7 +8,10 @@ Check out the [Ears Skin Manipulator](https://unascribed.com/ears) for a live pr
 
 The Manipulator is considered the current documentation, but it's still in beta. The old documentation that only describes how to use the pre-1.2.0 regions follows.
 
-# Old Documentation
+<details markdown>
+<summary>
+Old Documentation
+</summary>
 
 Ears adds two new regions to the player model; one is ears (wow!) and the other is a tail. Of course, the ears region is just *called* that because it's snappy and for the parallel with Tails; you can put whatever you want there. Horns, antlers, <a href="https://tvtropes.org/pmwiki/pmwiki.php/Main/IdiotHair" title="Warning: TVTropes link.">ahoge</a>, some combination thereof... whatever you want.
 
@@ -74,3 +77,5 @@ Note that the tail is attached just above the base of the torso; exactly two pix
 The tail also sways backward just a bit while walking to avoid clipping *too* badly into the legs.
 
 Hopefully that's enough to help you understand how the mod works and how to make a skin using it. Please [open an issue](https://github.com/unascribed/Ears/issues/new?labels=question) if you have further questions.
+
+</details>
